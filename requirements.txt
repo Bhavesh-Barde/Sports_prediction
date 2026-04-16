@@ -1,0 +1,10 @@
+pandas
+numpy
+xgboost
+scikit-learn
+shap
+requests
+python-dotenv
+matplotlib
+nfl-data-py
+nba_api

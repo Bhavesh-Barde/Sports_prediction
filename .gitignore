@@ -1,0 +1,15 @@
+# Data files (Don't upload these, they are too big)
+data/raw/*.csv
+data/processed/*.csv
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environments and Secrets
+.env
+venv/
+.vscode/
+
+# Models (Keep the JSON model if you want to show it off, ignore everything else)
+models/*.pkl
